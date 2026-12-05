@@ -43,8 +43,10 @@ def telegram_message(r):
     if mv.get("gainers"):
         lines.append("<b>🟢 Top gainers</b> (vol &gt; $1M)")
         lines += [f"{esc(c['symbol'])} {pct(c['change_24h'])}" for c in mv["gainers"][:3]]
+    if mv.get("losers"):
         lines.append("<b>🔴 Top losers</b>")
         lines += [f"{esc(c['symbol'])} {pct(c['change_24h'])}" for c in mv["losers"][:3]]
+    if mv.get("gainers") or mv.get("losers"):
         lines.append("")
     tr = r.get("trending")
     if tr and tr["top"]:
@@ -69,9 +71,9 @@ def x_thread(r):
     for t in r.get("takeaways", [])[1:]:
         posts.append(t)
     mv = r.get("movers") or {}
-    if mv.get("gainers"):
-        g = ", ".join(f"${c['symbol']} {pct(c['change_24h'])}" for c in mv["gainers"][:3])
-        l = ", ".join(f"${c['symbol']} {pct(c['change_24h'])}" for c in mv["losers"][:3])
+    if mv.get("gainers") or mv.get("losers"):
+        g = ", ".join(f"${c['symbol']} {pct(c['change_24h'])}" for c in mv.get("gainers", [])[:3]) or "none above +1%"
+        l = ", ".join(f"${c['symbol']} {pct(c['change_24h'])}" for c in mv.get("losers", [])[:3]) or "none below -1%"
         posts.append(f"Top movers (vol > $1M)\n🟢 {g}\n🔴 {l}")
     posts.append(f"Full report: {SITE_URL}\nData by @coingecko API + Solana RPC. Not financial advice.")
     return [p[:280] for p in posts]
@@ -144,8 +146,12 @@ def site_html(r, history):
         cards.append(f'<div class="card"><h2>Ecosystem breadth</h2><div class="big">{br["up"]}/{br["coins"]}</div>'
                      f'<p>top Solana tokens up in 24h ({br["up_pct"]}%). Median move {pct(br["median_change_24h"])}.</p>{meme_line}</div>')
     if net:
-        cards.append(f'<div class="card"><h2>Network (Solana RPC)</h2><div class="big">{net["tps_user"]:,} TPS</div>'
-                     f'<p>user transactions per second, {net["tps_total"]:,} including votes.</p>'
+        split = net["tps_user"] and net["tps_user"] < net["tps_total"]
+        tps_big = net["tps_user"] if split else net["tps_total"]
+        tps_note = (f'user transactions per second, {net["tps_total"]:,} including votes.' if split
+                    else "transactions per second, averaged over recent samples.")
+        cards.append(f'<div class="card"><h2>Network (Solana RPC)</h2><div class="big">{tps_big:,} TPS</div>'
+                     f'<p>{tps_note}</p>'
                      f'<p>Epoch {net["epoch"]} · {net["epoch_progress_pct"]}% done · slot {net["slot"]:,}</p></div>')
     take = "".join(f"<li>{esc(t)}</li>" for t in r.get("takeaways", []))
 
@@ -154,10 +160,13 @@ def site_html(r, history):
                        f'<td class="n">{money(c["price"])}</td><td class="n">{money(c["volume_24h"])}</td></tr>' for c in items)
 
     movers_html = ""
-    if mv and mv.get("gainers"):
+    if mv and (mv.get("gainers") or mv.get("losers")):
         head = '<tr><th>Token</th><th class="n">24h</th><th class="n">Price</th><th class="n">Volume</th></tr>'
-        movers_html = (f'<div class="card"><h2>🟢 Top gainers</h2><table>{head}{mover_rows(mv["gainers"])}</table></div>'
-                       f'<div class="card"><h2>🔴 Top losers</h2><table>{head}{mover_rows(mv["losers"])}</table></div>')
+        def block(title, items, empty):
+            body = f'<table>{head}{mover_rows(items)}</table>' if items else f'<p class="muted">{empty}</p>'
+            return f'<div class="card"><h2>{title}</h2>{body}</div>'
+        movers_html = (block("🟢 Top gainers", mv.get("gainers"), "No liquid token rose more than 1% today.")
+                       + block("🔴 Top losers", mv.get("losers"), "No liquid token fell more than 1% today."))
     dex_html = ""
     if dx and dx["by_dex"]:
         bars = "".join(f'<tr><td>{esc(d["dex"])}</td><td style="width:55%"><div class="bar" style="width:{d["share_pct"]}%"></div></td>'

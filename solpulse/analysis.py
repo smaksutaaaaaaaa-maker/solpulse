@@ -18,10 +18,19 @@ def _f(value, default=0.0):
 
 
 def is_stable(coin):
+    """Stablecoins, yield-bearing dollars and fund tokens: prices that barely move.
+
+    They are excluded from breadth and movers, otherwise a +0.02% stable would show up as a "gainer".
+    """
     sym = (coin.get("symbol") or "").lower()
     name = (coin.get("name") or "").lower()
     pegged = abs(_f(coin.get("current_price"), 0) - 1) < 0.02 and abs(_f(coin.get("price_change_percentage_24h"))) < 1
-    return pegged and (any(h in sym for h in STABLE_HINTS) or "dollar" in name or "usd" in name)
+    if pegged and (any(h in sym for h in STABLE_HINTS) or "dollar" in name or "usd" in name):
+        return True
+    # Anything that moved less than 0.3% in 24h and less than 1% in 7 days behaves like a pegged asset.
+    flat_24h = abs(_f(coin.get("price_change_percentage_24h"), 99)) < 0.3
+    flat_7d = abs(_f(coin.get("price_change_percentage_7d_in_currency"), 99)) < 1
+    return flat_24h and flat_7d
 
 
 def pct24(coin):
@@ -58,9 +67,11 @@ def breadth(markets):
 
 def movers(markets, n=5):
     pool = [c for c in markets if c.get("id") != "solana" and not is_stable(c) and _f(c.get("total_volume")) >= MIN_MOVER_VOLUME]
-    ranked = sorted(pool, key=pct24)
     short = lambda c: {"name": c["name"], "symbol": c["symbol"].upper(), "change_24h": round(pct24(c), 2), "price": _f(c["current_price"]), "volume_24h": _f(c.get("total_volume"))}
-    return {"gainers": [short(c) for c in reversed(ranked[-n:])], "losers": [short(c) for c in ranked[:n]]}
+    # Only real moves: a "gainer" must be up at least 1%, a "loser" down at least 1%.
+    gainers = sorted((c for c in pool if pct24(c) >= 1), key=pct24, reverse=True)[:n]
+    losers = sorted((c for c in pool if pct24(c) <= -1), key=pct24)[:n]
+    return {"gainers": [short(c) for c in gainers], "losers": [short(c) for c in losers]}
 
 
 def meme_heat(categories, sol):
@@ -168,8 +179,11 @@ def takeaways(r):
         mood = "broad risk-on" if br["up_pct"] >= 60 else "broad risk-off" if br["up_pct"] <= 40 else "a mixed tape"
         out.append(f"{br['up']} of {br['coins']} top Solana-ecosystem tokens rose ({br['up_pct']}%), {mood}; the median token {rel}.")
     if meme and "vs_sol_pp" in meme:
-        verb = "beat" if meme["vs_sol_pp"] > 0 else "trailed"
-        out.append(f"Solana memecoins {verb} SOL by {abs(meme['vs_sol_pp']):.1f} pp (sector market cap {meme['change_24h']:+.1f}%).")
+        if abs(meme["vs_sol_pp"]) < 0.5:
+            out.append(f"Solana memecoins moved in line with SOL (sector market cap {meme['change_24h']:+.1f}%).")
+        else:
+            verb = "beat" if meme["vs_sol_pp"] > 0 else "trailed"
+            out.append(f"Solana memecoins {verb} SOL by {abs(meme['vs_sol_pp']):.1f} pp (sector market cap {meme['change_24h']:+.1f}%).")
     dx = r.get("dex")
     if dx and dx["by_dex"]:
         lead = dx["by_dex"][0]
@@ -187,7 +201,11 @@ def takeaways(r):
         out.append(f"Of the {lf['pools']} newest pools, {top['share_pct']}% launched on {top['dex']} and only {lf['liquid']} ({lf['liquid_pct']}%) hold over ${LIQUID_POOL_USD:,} in liquidity.")
     net = r.get("network")
     if net and net["tps_total"]:
-        out.append(f"Network: {net['tps_user']:,} user TPS of {net['tps_total']:,} total ({round(100 * net['tps_user'] / net['tps_total'])}% non-vote), epoch {net['epoch']} at {net['epoch_progress_pct']}%.")
+        if net["tps_user"] and net["tps_user"] < net["tps_total"]:
+            tps = f"{net['tps_user']:,} user TPS of {net['tps_total']:,} total ({round(100 * net['tps_user'] / net['tps_total'])}% non-vote)"
+        else:
+            tps = f"{net['tps_total']:,} transactions per second"
+        out.append(f"Network: {tps}, epoch {net['epoch']} at {net['epoch_progress_pct']}%.")
     return out
 
 
