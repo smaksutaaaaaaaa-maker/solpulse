@@ -65,7 +65,7 @@ python main.py --sample --out /tmp/pulse && open /tmp/pulse/index.html
 cp .env.example .env        # then put your CoinGecko key into .env
 python main.py --no-telegram
 
-# 3) Tests (15 unit tests, offline)
+# 3) Tests (18 unit tests, offline)
 python -m unittest -v tests.test_solpulse
 ```
 
