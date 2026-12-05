@@ -1,6 +1,6 @@
 Solana Daily Pulse, 2026-12-05 🧵
 
-SOL $55.63 (-11.3% 24h, -20.1% 7d)
+SOL $55.72 (-10.7% 24h, -20.1% 7d)
 
 ---
 
@@ -8,7 +8,7 @@ SOL $55.63 (-11.3% 24h, -20.1% 7d)
 
 ---
 
-Solana memecoins moved in line with SOL (sector market cap -11.4%).
+Solana memecoins trailed SOL by 0.9 pp (sector market cap -11.5%).
 
 ---
 
@@ -20,17 +20,17 @@ Orca handled 42% of volume across the 20 busiest Solana pools.
 
 ---
 
-Of the 100 newest pools, 89% launched on Pump.fun and only 7 (7%) hold over $10,000 in liquidity.
+Of the 100 newest pools, 80% launched on Pump.fun and only 7 (7%) hold over $10,000 in liquidity.
 
 ---
 
-Network: 2,226 transactions per second, epoch 1106 at 24.9%.
+Network: 2,235 transactions per second, epoch 1106 at 25.5%.
 
 ---
 
 Top movers (vol > $1M)
-🟢 $STRK +54.0%
-🔴 $FLUID -26.3%, $WLFI -24.9%, $INJ -23.0%
+🟢 $STRK +54.4%
+🔴 $FLUID -27.4%, $WLFI -23.9%, $INJ -22.8%
 
 ---
 
