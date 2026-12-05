@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-05",
+  "sol": {
+    "price": 55.78,
+    "change_24h": -10.96,
+    "change_7d": -20.08,
+    "volume_24h": 10236118605.0,
+    "sparkline_7d": [
+      70.4384,
+      70.551,
+      70.4327,
+      70.7063,
+      69.3746,
+      71.8871,
+      72.5232,
+      70.4569,
+      71.8419,
+      71.9869,
+      71.6833,
+      70.7555,
+      70.4209,
+      71.9198,
+      73.5571,
+      73.0211,
+      73.6215,
+      73.5343,
+      73.6479,
+      72.4229,
+      72.2553,
+      72.3771,
+      72.2313,
+      72.1992,
+      71.9528,
+      71.2492,
+      70.9361,
+      67.6877,
+      64.4519,
+      66.2317,
+      67.0803,
+      69.7583,
+      68.0753,
+      67.5178,
+      67.041,
+      64.8571,
+      62.4431,
+      56.507,
+      56.1347,
+      57.5526,
+      56.6421,
+      55.2686
+    ]
+  },
+  "breadth": {
+    "coins": 81,
+    "up": 12,
+    "up_pct": 15,
+    "median_change_24h": -9.3
+  },
+  "movers": {
+    "gainers": [
+      {
+        "name": "Starknet",
+        "symbol": "STRK",
+        "change_24h": 55.77,
+        "price": 0.0494248,
+        "volume_24h": 457014669.0
+      },
+      {
+        "name": "SpaceX xStock",
+        "symbol": "SPCXX",
+        "change_24h": 0.07,
+        "price": 131.77,
+        "volume_24h": 5896496.0
+      },
+      {
+        "name": "syrupUSDC",
+        "symbol": "SYRUPUSDC",
+        "change_24h": 0.02,
+        "price": 1.19,
+        "volume_24h": 9043572.0
+      },
+      {
+        "name": "USX",
+        "symbol": "USX",
+        "change_24h": 0.02,
+        "price": 0.999123,
+        "volume_24h": 2007719.0
+      },
+      {
+        "name": "OnRe Tokenized Reinsurance",
+        "symbol": "ONYC",
+        "change_24h": 0.01,
+        "price": 1.17,
+        "volume_24h": 27162582.0
+      }
+    ],
+    "losers": [
+      {
+        "name": "Fluid",
+        "symbol": "FLUID",
+        "change_24h": -25.58,
+        "price": 0.983326,
+        "volume_24h": 2034756.0
+      },
+      {
+        "name": "World Liberty Financial",
+        "symbol": "WLFI",
+        "change_24h": -24.6,
+        "price": 0.00733908,
+        "volume_24h": 63326790.0
+      },
+      {
+        "name": "Injective",
+        "symbol": "INJ",
+        "change_24h": -22.74,
+        "price": 4.72,
+        "volume_24h": 216084016.0
+      },
+      {
+        "name": "Virtuals Protocol",
+        "symbol": "VIRTUAL",
+        "change_24h": -18.85,
+        "price": 0.250026,
+        "volume_24h": 38398319.0
+      },
+      {
+        "name": "Jupiter",
+        "symbol": "JUP",
+        "change_24h": -17.53,
+        "price": 0.182005,
+        "volume_24h": 69589652.0
+      }
+    ]
+  },
+  "meme": {
+    "market_cap": 1534782385.3254893,
+    "change_24h": -11.01,
+    "volume_24h": 625801073.1837654,
+    "vs_sol_pp": -0.05
+  },
+  "dex": {
+    "pools": 20,
+    "volume_24h": 1011078288.2122874,
+    "by_dex": [
+      {
+        "dex": "Orca",
+        "share_pct": 42.2,
+        "volume_24h": 426631062.8908848
+      },
+      {
+        "dex": "Meteora DAMM V2",
+        "share_pct": 22.6,
+        "volume_24h": 228744455.785378
+      },
+      {
+        "dex": "PumpSwap",
+        "share_pct": 13.8,
+        "volume_24h": 139423451.04758713
+      },
+      {
+        "dex": "Meteora",
+        "share_pct": 8.3,
+        "volume_24h": 84178912.3203636
+      },
+      {
+        "dex": "Raydium (CLMM)",
+        "share_pct": 4.7,
+        "volume_24h": 47614177.5098198
+      },
+      {
+        "dex": "Manifest",
+        "share_pct": 3.9,
+        "volume_24h": 39889779.5381296
+      },
+      {
+        "dex": "Byreal",
+        "share_pct": 2.4,
+        "volume_24h": 24694694.8750813
+      },
+      {
+        "dex": "ZeroFi",
+        "share_pct": 2.0,
+        "volume_24h": 19901754.2450432
+      }
+    ],
+    "top": [
+      {
+        "name": "SOL / USDC",
+        "dex": "Orca",
+        "volume_24h": 235807306.973543,
+        "change_24h": -10.698,
+        "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+      },
+      {
+        "name": "ՍЅᎠТ / ՍЅᎠТ",
+        "dex": "Meteora DAMM V2",
+        "volume_24h": 228744455.785378,
+        "change_24h": -100.0,
+        "address": "EDJdCNijPJwEL28mHWQteNDoRC1RfZG1iqB5XezW9bp7"
+      },
+      {
+        "name": "WETH / SOL",
+        "dex": "Orca",
+        "volume_24h": 51022904.7785101,
+        "change_24h": -15.02,
+        "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF"
+      },
+      {
+        "name": "SOL / USDC",
+        "dex": "Raydium (CLMM)",
+        "volume_24h": 47614177.5098198,
+        "change_24h": -10.692,
+        "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv"
+      },
+      {
+        "name": "cbBTC / USDC",
+        "dex": "Meteora",
+        "volume_24h": 45716776.1625006,
+        "change_24h": -12.222,
+        "address": "7ubS3GccjhQY99AYNKXjNJqnXjaokEdfdV915xnCb96r"
+      }
+    ]
+  },
+  "trending": {
+    "pools": 20,
+    "younger_than_24h": 2,
+    "buy_sell_ratio": 1.38,
+    "top": [
+      {
+        "symbol": "P=NIS",
+        "dex": "PumpSwap",
+        "volume_24h": 7802754.6877862,
+        "change_24h": 2512.704,
+        "address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB"
+      },
+      {
+        "symbol": "Jesus",
+        "dex": "PumpSwap",
+        "volume_24h": 2265205.81585902,
+        "change_24h": -62.711,
+        "address": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby"
+      },
+      {
+        "symbol": "QI",
+        "dex": "PumpSwap",
+        "volume_24h": 591226.544052685,
+        "change_24h": -43.563,
+        "address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn"
+      },
+      {
+        "symbol": "CLAUDIA",
+        "dex": "PumpSwap",
+        "volume_24h": 1274753.15403679,
+        "change_24h": 5.333,
+        "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr"
+      },
+      {
+        "symbol": "Pois",
+        "dex": "PumpSwap",
+        "volume_24h": 1085610.24032178,
+        "change_24h": 4.356,
+        "address": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL"
+      }
+    ]
+  },
+  "launches": {
+    "pools": 100,
+    "liquid": 8,
+    "liquid_pct": 8,
+    "by_dex": [
+      {
+        "dex": "Pump.fun",
+        "count": 74,
+        "share_pct": 74
+      },
+      {
+        "dex": "PumpSwap",
+        "count": 14,
+        "share_pct": 14
+      },
+      {
+        "dex": "Meteora DBC",
+        "count": 6,
+        "share_pct": 6
+      },
+      {
+        "dex": "Meteora DAMM V2",
+        "count": 6,
+        "share_pct": 6
+      }
+    ]
+  },
+  "network": {
+    "tps_total": 2105,
+    "tps_user": 2105,
+    "epoch": 1106,
+    "epoch_progress_pct": 24.5,
+    "slot": 477898025
+  },
+  "takeaways": [
+    "SOL is down 11.0% in 24h (-20.1% over 7 days).",
+    "12 of 81 top Solana-ecosystem tokens rose (15%), broad risk-off; the median token outperformed SOL by 1.7 pp.",
+    "Solana memecoins trailed SOL by 0.1 pp (sector market cap -11.0%).",
+    "Orca handled 42% of volume across the 20 busiest Solana pools.",
+    "2 of 20 trending pools are less than a day old; buyers lead with a 1.38 buy/sell ratio.",
+    "Of the 100 newest pools, 74% launched on Pump.fun and only 8 (8%) hold over $10,000 in liquidity.",
+    "Network: 2,105 user TPS of 2,105 total (100% non-vote), epoch 1106 at 24.5%."
+  ]
+}

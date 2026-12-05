@@ -1,0 +1,38 @@
+Solana Daily Pulse, 2026-12-05 🧵
+
+SOL $55.78 (-11.0% 24h, -20.1% 7d)
+
+---
+
+12 of 81 top Solana-ecosystem tokens rose (15%), broad risk-off; the median token outperformed SOL by 1.7 pp.
+
+---
+
+Solana memecoins trailed SOL by 0.1 pp (sector market cap -11.0%).
+
+---
+
+Orca handled 42% of volume across the 20 busiest Solana pools.
+
+---
+
+2 of 20 trending pools are less than a day old; buyers lead with a 1.38 buy/sell ratio.
+
+---
+
+Of the 100 newest pools, 74% launched on Pump.fun and only 8 (8%) hold over $10,000 in liquidity.
+
+---
+
+Network: 2,105 user TPS of 2,105 total (100% non-vote), epoch 1106 at 24.5%.
+
+---
+
+Top movers (vol > $1M)
+🟢 $STRK +55.8%, $SPCXX +0.1%, $SYRUPUSDC +0.0%
+🔴 $FLUID -25.6%, $WLFI -24.6%, $INJ -22.7%
+
+---
+
+Full report: https://smaksutaaaaaaaa-maker.github.io/solpulse/
+Data by @coingecko API + Solana RPC. Not financial advice.
