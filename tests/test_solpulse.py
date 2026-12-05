@@ -57,6 +57,30 @@ class AnalysisTests(unittest.TestCase):
         self.assertEqual(lf["liquid"], 10)
         self.assertEqual(lf["by_dex"][0]["dex"], "Pump.fun")
 
+    def test_flat_yield_tokens_are_not_movers_or_breadth(self):
+        flat = {"id": "syrup", "symbol": "syrupusdc", "name": "Syrup USDC", "current_price": 1.13,
+                "total_volume": 5e6, "price_change_percentage_24h": 0.02,
+                "price_change_percentage_7d_in_currency": 0.1}
+        markets = self.markets + [flat]
+        mv = analysis.movers(markets)
+        self.assertNotIn("SYRUPUSDC", [c["symbol"] for c in mv["gainers"]])
+        self.assertEqual(analysis.breadth(markets)["coins"], analysis.breadth(self.markets)["coins"])
+
+    def test_red_day_has_no_fake_gainers(self):
+        red = [dict(c, price_change_percentage_24h=-5, price_change_percentage_24h_in_currency=-5) for c in self.markets]
+        mv = analysis.movers(red)
+        self.assertEqual(mv["gainers"], [])
+        self.assertTrue(mv["losers"])
+        recap = main.build_recap("d", 0, red, [], {"data": []}, {"data": []}, {"data": []}, None)
+        self.assertIn("none above +1%", "\n".join(render.x_thread(recap)))
+        self.assertIn("No liquid token rose", render.site_html(recap, []))
+
+    def test_tps_wording_without_vote_split(self):
+        recap = {"network": {"tps_total": 2105, "tps_user": 2105, "epoch": 1, "epoch_progress_pct": 5.0, "slot": 1}}
+        line = analysis.takeaways(recap)[-1]
+        self.assertIn("2,105 transactions per second", line)
+        self.assertNotIn("non-vote", line)
+
     def test_takeaways_only_use_present_sections(self):
         recap = {"date": "x", "sol": None, "breadth": None, "meme": None, "dex": None,
                  "trending": None, "launches": None, "network": None}
