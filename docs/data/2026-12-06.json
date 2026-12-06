@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-06",
+  "sol": {
+    "price": 62.56,
+    "change_24h": 14.77,
+    "change_7d": -14.24,
+    "volume_24h": 5609399643.0,
+    "sparkline_7d": [
+      72.037,
+      72.2174,
+      71.324,
+      71.9633,
+      71.6689,
+      70.9839,
+      70.691,
+      70.2811,
+      72.4762,
+      73.845,
+      73.0789,
+      73.5957,
+      73.3939,
+      73.6427,
+      72.4123,
+      72.3932,
+      72.7388,
+      72.4736,
+      72.1711,
+      72.6623,
+      70.4565,
+      71.188,
+      66.9566,
+      64.1148,
+      67.9649,
+      66.4837,
+      68.7929,
+      68.0634,
+      66.8954,
+      66.565,
+      64.2641,
+      62.0418,
+      57.5391,
+      56.2159,
+      57.7406,
+      56.369,
+      54.0956,
+      56.1616,
+      56.5745,
+      59.154,
+      59.2266,
+      59.9677
+    ]
+  },
+  "breadth": {
+    "coins": 64,
+    "up": 61,
+    "up_pct": 95,
+    "median_change_24h": 11.11
+  },
+  "movers": {
+    "gainers": [
+      {
+        "name": "Starknet",
+        "symbol": "STRK",
+        "change_24h": 51.53,
+        "price": 0.068651,
+        "volume_24h": 886050969.0
+      },
+      {
+        "name": "Raydium",
+        "symbol": "RAY",
+        "change_24h": 24.94,
+        "price": 1.26,
+        "volume_24h": 50047311.0
+      },
+      {
+        "name": "Jupiter",
+        "symbol": "JUP",
+        "change_24h": 24.42,
+        "price": 0.216027,
+        "volume_24h": 59146073.0
+      },
+      {
+        "name": "Injective",
+        "symbol": "INJ",
+        "change_24h": 22.67,
+        "price": 5.55,
+        "volume_24h": 144265478.0
+      },
+      {
+        "name": "dogwifhat",
+        "symbol": "WIF",
+        "change_24h": 21.95,
+        "price": 0.13087,
+        "volume_24h": 43429024.0
+      }
+    ],
+    "losers": []
+  },
+  "meme": {
+    "market_cap": 1704641202.5438182,
+    "change_24h": 15.56,
+    "volume_24h": 414801293.69811493,
+    "vs_sol_pp": 0.79
+  },
+  "dex": {
+    "pools": 20,
+    "volume_24h": 858217424.1522334,
+    "by_dex": [
+      {
+        "dex": "Meteora DAMM V2",
+        "share_pct": 45.0,
+        "volume_24h": 386357256.715954
+      },
+      {
+        "dex": "PumpSwap",
+        "share_pct": 30.9,
+        "volume_24h": 265348368.5982865
+      },
+      {
+        "dex": "Orca",
+        "share_pct": 16.1,
+        "volume_24h": 138600164.6277608
+      },
+      {
+        "dex": "Meteora",
+        "share_pct": 5.3,
+        "volume_24h": 45330108.5472161
+      },
+      {
+        "dex": "Raydium (CLMM)",
+        "share_pct": 2.6,
+        "volume_24h": 22581525.663016
+      }
+    ],
+    "top": [
+      {
+        "name": "ՍЅᎠТ / ՍЅᎠТ",
+        "dex": "Meteora DAMM V2",
+        "volume_24h": 386357256.715954,
+        "change_24h": 4.47,
+        "address": "EDJdCNijPJwEL28mHWQteNDoRC1RfZG1iqB5XezW9bp7"
+      },
+      {
+        "name": "SOL / USDC",
+        "dex": "Orca",
+        "volume_24h": 91202941.9376169,
+        "change_24h": 14.89,
+        "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+      },
+      {
+        "name": "FEPE / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 34522362.0840323,
+        "change_24h": 380.45,
+        "address": "DfYJZYPasr69PnqWNm8kgi7cGeDeMa9c2d55eyyMgcSu"
+      },
+      {
+        "name": "WETH / SOL",
+        "dex": "Orca",
+        "volume_24h": 25334899.7896315,
+        "change_24h": 12.867,
+        "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF"
+      },
+      {
+        "name": "SOL / USDC",
+        "dex": "Meteora",
+        "volume_24h": 23875911.8800676,
+        "change_24h": 14.859,
+        "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6"
+      }
+    ]
+  },
+  "trending": {
+    "pools": 20,
+    "younger_than_24h": 3,
+    "buy_sell_ratio": 1.45,
+    "top": [
+      {
+        "symbol": "Blep",
+        "dex": "PumpSwap",
+        "volume_24h": 1997140.57582365,
+        "change_24h": 151.631,
+        "address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR"
+      },
+      {
+        "symbol": "FEPE",
+        "dex": "PumpSwap",
+        "volume_24h": 359431.015322101,
+        "change_24h": -49.394,
+        "address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj"
+      },
+      {
+        "symbol": "P=NIS",
+        "dex": "PumpSwap",
+        "volume_24h": 1096881.24462082,
+        "change_24h": -82.128,
+        "address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB"
+      },
+      {
+        "symbol": "QI",
+        "dex": "PumpSwap",
+        "volume_24h": 365861.063368367,
+        "change_24h": 57.45,
+        "address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn"
+      },
+      {
+        "symbol": "Pinu",
+        "dex": "PumpSwap",
+        "volume_24h": 1430021.69842305,
+        "change_24h": 41.798,
+        "address": "GmQMjy9xxGJ5YbpFdppA7v5jdPcd5WHdSB6X8FjnNV2b"
+      }
+    ]
+  },
+  "launches": {
+    "pools": 100,
+    "liquid": 9,
+    "liquid_pct": 9,
+    "by_dex": [
+      {
+        "dex": "Pump.fun",
+        "count": 77,
+        "share_pct": 77
+      },
+      {
+        "dex": "Meteora DAMM V2",
+        "count": 9,
+        "share_pct": 9
+      },
+      {
+        "dex": "PumpSwap",
+        "count": 8,
+        "share_pct": 8
+      },
+      {
+        "dex": "Meteora DBC",
+        "count": 4,
+        "share_pct": 4
+      }
+    ]
+  },
+  "network": {
+    "tps_total": 2126,
+    "tps_user": 2126,
+    "epoch": 1107,
+    "epoch_progress_pct": 5.6,
+    "slot": 478248083
+  },
+  "takeaways": [
+    "SOL is up 14.8% in 24h (-14.2% over 7 days).",
+    "61 of 64 top Solana-ecosystem tokens rose (95%), broad risk-on; the median token lagged SOL by 3.7 pp.",
+    "Solana memecoins beat SOL by 0.8 pp (sector market cap +15.6%).",
+    "Meteora DAMM V2 handled 45% of volume across the 20 busiest Solana pools.",
+    "3 of 20 trending pools are less than a day old; buyers lead with a 1.45 buy/sell ratio.",
+    "Of the 100 newest pools, 77% launched on Pump.fun and only 9 (9%) hold over $10,000 in liquidity.",
+    "Network: 2,126 transactions per second, epoch 1107 at 5.6%."
+  ]
+}
