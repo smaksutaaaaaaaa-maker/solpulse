@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-11",
+  "sol": {
+    "price": 57.86,
+    "change_24h": -6.95,
+    "change_7d": -16.89,
+    "volume_24h": 2772744914.0,
+    "sparkline_7d": [
+      68.7929,
+      68.0634,
+      66.8954,
+      66.565,
+      64.2641,
+      62.0418,
+      57.5391,
+      56.2159,
+      57.7406,
+      56.369,
+      54.0956,
+      56.1616,
+      56.5745,
+      59.154,
+      59.2266,
+      59.9677,
+      61.6948,
+      61.9124,
+      61.1489,
+      61.4032,
+      61.6827,
+      62.2037,
+      61.3747,
+      59.5718,
+      59.1642,
+      59.284,
+      59.5041,
+      60.2915,
+      58.759,
+      60.019,
+      59.6857,
+      59.5241,
+      60.2585,
+      60.7126,
+      62.8076,
+      61.6,
+      62.3621,
+      60.7984,
+      60.6329,
+      59.9719,
+      59.0479,
+      59.274
+    ]
+  },
+  "breadth": {
+    "coins": 64,
+    "up": 6,
+    "up_pct": 9,
+    "median_change_24h": -3.9
+  },
+  "movers": {
+    "gainers": [
+      {
+        "name": "Grass",
+        "symbol": "GRASS",
+        "change_24h": 8.23,
+        "price": 0.302313,
+        "volume_24h": 20329559.0
+      }
+    ],
+    "losers": [
+      {
+        "name": "World Liberty Financial",
+        "symbol": "WLFI",
+        "change_24h": -12.14,
+        "price": 0.00677684,
+        "volume_24h": 25597724.0
+      },
+      {
+        "name": "Circle xStock",
+        "symbol": "CRCLX",
+        "change_24h": -9.14,
+        "price": 45.13,
+        "volume_24h": 5120034.0
+      },
+      {
+        "name": "NVIDIA xStock",
+        "symbol": "NVDAX",
+        "change_24h": -8.78,
+        "price": 124.57,
+        "volume_24h": 12581383.0
+      },
+      {
+        "name": "Binance Staked SOL",
+        "symbol": "BNSOL",
+        "change_24h": -7.02,
+        "price": 66.16,
+        "volume_24h": 1428101.0
+      },
+      {
+        "name": "Jito Staked SOL",
+        "symbol": "JITOSOL",
+        "change_24h": -6.98,
+        "price": 76.0,
+        "volume_24h": 10010100.0
+      }
+    ]
+  },
+  "meme": {
+    "market_cap": 1641284392.730294,
+    "change_24h": -3.54,
+    "volume_24h": 248446319.2043925,
+    "vs_sol_pp": 3.41
+  },
+  "dex": {
+    "pools": 20,
+    "volume_24h": 435119502.6011331,
+    "by_dex": [
+      {
+        "dex": "PumpSwap",
+        "share_pct": 71.7,
+        "volume_24h": 312179204.03334206
+      },
+      {
+        "dex": "Orca",
+        "share_pct": 14.9,
+        "volume_24h": 64811166.0731601
+      },
+      {
+        "dex": "Humidifi",
+        "share_pct": 6.7,
+        "volume_24h": 29132352.9167342
+      },
+      {
+        "dex": "Meteora",
+        "share_pct": 6.7,
+        "volume_24h": 28996779.5778967
+      }
+    ],
+    "top": [
+      {
+        "name": "SOL / USDC",
+        "dex": "Orca",
+        "volume_24h": 64811166.0731601,
+        "change_24h": -7.032,
+        "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+      },
+      {
+        "name": "GTA 7 VII / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 50942711.8624039,
+        "change_24h": 13762.143,
+        "address": "BWMoGuPgHTjqojkyHrJoiY2yH7sVGm2H6JisUHvxGxuf"
+      },
+      {
+        "name": "DAC / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 30956823.1191665,
+        "change_24h": 258.564,
+        "address": "B6ozBEKgGxi5J1yk6NhZZ9XaCMJ7npt2k45hGnvcjuh6"
+      },
+      {
+        "name": "SOL / USDC",
+        "dex": "Humidifi",
+        "volume_24h": 29132352.9167342,
+        "change_24h": -6.916,
+        "address": "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu"
+      },
+      {
+        "name": "UKFLMS / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 27333528.5792209,
+        "change_24h": 165.08,
+        "address": "56qoem23TVXKNZx4v6xXFWMi9JUu2spEzCi3zzwEed6t"
+      }
+    ]
+  },
+  "trending": {
+    "pools": 20,
+    "younger_than_24h": 3,
+    "buy_sell_ratio": 1.18,
+    "top": [
+      {
+        "symbol": "TWO",
+        "dex": "PumpSwap",
+        "volume_24h": 3331685.72100231,
+        "change_24h": 82.687,
+        "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+      },
+      {
+        "symbol": "QEPE",
+        "dex": "PumpSwap",
+        "volume_24h": 5791689.3217236,
+        "change_24h": 236.253,
+        "address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG"
+      },
+      {
+        "symbol": "bob",
+        "dex": "PumpSwap",
+        "volume_24h": 2202192.09155551,
+        "change_24h": 575.869,
+        "address": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G"
+      },
+      {
+        "symbol": "STONK",
+        "dex": "Orca",
+        "volume_24h": 1086392.4436816,
+        "change_24h": -12.612,
+        "address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg"
+      },
+      {
+        "symbol": "TripleT",
+        "dex": "PumpSwap",
+        "volume_24h": 375454.210115262,
+        "change_24h": -37.06,
+        "address": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+      }
+    ]
+  },
+  "launches": {
+    "pools": 100,
+    "liquid": 4,
+    "liquid_pct": 4,
+    "by_dex": [
+      {
+        "dex": "Pump.fun",
+        "count": 78,
+        "share_pct": 78
+      },
+      {
+        "dex": "PumpSwap",
+        "count": 7,
+        "share_pct": 7
+      },
+      {
+        "dex": "Meteora DAMM V2",
+        "count": 5,
+        "share_pct": 5
+      },
+      {
+        "dex": "Meteora DBC",
+        "count": 5,
+        "share_pct": 5
+      }
+    ]
+  },
+  "network": {
+    "tps_total": 2033,
+    "tps_user": 2033,
+    "epoch": 1111,
+    "epoch_progress_pct": 10.4,
+    "slot": 479997071
+  },
+  "takeaways": [
+    "SOL is down 7.0% in 24h (-16.9% over 7 days).",
+    "6 of 64 top Solana-ecosystem tokens rose (9%), broad risk-off; the median token outperformed SOL by 3.1 pp.",
+    "Solana memecoins beat SOL by 3.4 pp (sector market cap -3.5%).",
+    "PumpSwap handled 72% of volume across the 20 busiest Solana pools.",
+    "3 of 20 trending pools are less than a day old; buyers lead with a 1.18 buy/sell ratio.",
+    "Of the 100 newest pools, 78% launched on Pump.fun and only 4 (4%) hold over $10,000 in liquidity.",
+    "Network: 2,033 transactions per second, epoch 1111 at 10.4%."
+  ]
+}
