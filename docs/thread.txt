@@ -1,36 +1,36 @@
 Solana Daily Pulse, 2026-12-16 🧵
 
-SOL $55.55 (+0.3% 24h, -7.8% 7d)
+SOL $53.15 (-4.0% 24h, -14.5% 7d)
 
 ---
 
-35 of 62 top Solana-ecosystem tokens rose (56%), a mixed tape; the median token moved in line with SOL.
+8 of 64 top Solana-ecosystem tokens rose (12%), broad risk-off; the median token outperformed SOL by 1.8 pp.
 
 ---
 
-Solana memecoins beat SOL by 3.2 pp (sector market cap +3.4%).
+Solana memecoins beat SOL by 4.3 pp (sector market cap +0.3%).
 
 ---
 
-PumpSwap handled 58% of volume across the 20 busiest Solana pools.
+PumpSwap handled 55% of volume across the 20 busiest Solana pools.
 
 ---
 
-3 of 20 trending pools are less than a day old; buyers lead with a 1.29 buy/sell ratio.
+4 of 20 trending pools are less than a day old; buyers lead with a 1.37 buy/sell ratio.
 
 ---
 
-Of the 100 newest pools, 99% launched on Pump.fun and only 2 (2%) hold over $10,000 in liquidity.
+Of the 100 newest pools, 86% launched on Pump.fun and only 5 (5%) hold over $10,000 in liquidity.
 
 ---
 
-Network: 1,720 transactions per second, epoch 1115 at 85.0%.
+Network: 2,393 transactions per second, epoch 1116 at 42.6%.
 
 ---
 
 Top movers (vol > $1M)
-🟢 $ZBCN +12.3%, $STRK +10.9%, $TRUMP +9.0%
-🔴 $CRCLX -4.5%, $NVDAX -3.9%, $WLFI -3.2%
+🟢 $DBR +8.0%, $WIF +6.4%, $ZBCN +6.4%
+🔴 $STRK -13.5%, $GRASS -7.3%, $KMNO -5.4%
 
 ---
 
