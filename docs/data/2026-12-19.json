@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-19",
+  "sol": {
+    "price": 60.26,
+    "change_24h": 9.66,
+    "change_7d": 3.81,
+    "volume_24h": 3566365520.0,
+    "sparkline_7d": [
+      57.9184,
+      57.8913,
+      57.5047,
+      57.3171,
+      57.8336,
+      57.8457,
+      57.5126,
+      57.4428,
+      57.9695,
+      57.5405,
+      57.904,
+      57.3473,
+      57.173,
+      57.1123,
+      56.4259,
+      55.7588,
+      55.4376,
+      55.4324,
+      56.3464,
+      55.4683,
+      55.8258,
+      54.9887,
+      55.9456,
+      55.4789,
+      55.1995,
+      53.7043,
+      53.8822,
+      54.3763,
+      55.4798,
+      56.1894,
+      56.8895,
+      57.5569,
+      57.9895,
+      56.4263,
+      55.4585,
+      55.342,
+      55.1499,
+      56.8441,
+      57.2559,
+      59.0321,
+      59.6723,
+      60.3224
+    ]
+  },
+  "breadth": {
+    "coins": 64,
+    "up": 62,
+    "up_pct": 97,
+    "median_change_24h": 7.12
+  },
+  "movers": {
+    "gainers": [
+      {
+        "name": "Virtuals Protocol",
+        "symbol": "VIRTUAL",
+        "change_24h": 17.54,
+        "price": 0.317452,
+        "volume_24h": 56596139.0
+      },
+      {
+        "name": "Starknet",
+        "symbol": "STRK",
+        "change_24h": 14.62,
+        "price": 0.04748543,
+        "volume_24h": 136666915.0
+      },
+      {
+        "name": "MicroStrategy xStock",
+        "symbol": "MSTRX",
+        "change_24h": 12.88,
+        "price": 62.31,
+        "volume_24h": 2870227.0
+      },
+      {
+        "name": "Basic Attention",
+        "symbol": "BAT",
+        "change_24h": 11.05,
+        "price": 0.068491,
+        "volume_24h": 11782085.0
+      },
+      {
+        "name": "Circle xStock",
+        "symbol": "CRCLX",
+        "change_24h": 10.55,
+        "price": 46.96,
+        "volume_24h": 4542634.0
+      }
+    ],
+    "losers": []
+  },
+  "meme": {
+    "market_cap": 1756370104.222875,
+    "change_24h": 6.27,
+    "volume_24h": 273111491.2625589,
+    "vs_sol_pp": -3.39
+  },
+  "dex": {
+    "pools": 20,
+    "volume_24h": 401829562.5981643,
+    "by_dex": [
+      {
+        "dex": "PumpSwap",
+        "share_pct": 60.7,
+        "volume_24h": 244013120.2887418
+      },
+      {
+        "dex": "Orca",
+        "share_pct": 27.8,
+        "volume_24h": 111675067.26656988
+      },
+      {
+        "dex": "Raydium (CLMM)",
+        "share_pct": 5.0,
+        "volume_24h": 20181820.9296647
+      },
+      {
+        "dex": "Manifest",
+        "share_pct": 3.3,
+        "volume_24h": 13414946.3263222
+      },
+      {
+        "dex": "Meteora",
+        "share_pct": 3.1,
+        "volume_24h": 12544607.7868657
+      }
+    ],
+    "top": [
+      {
+        "name": "SOL / USDC",
+        "dex": "Orca",
+        "volume_24h": 88234396.4121922,
+        "change_24h": 10.078,
+        "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+      },
+      {
+        "name": "USFF / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 46475830.3289891,
+        "change_24h": 19.248,
+        "address": "FKmNsFKaVA2wZnZxfWWyBBZP29Yc5sQeUNcyCMYCWDtE"
+      },
+      {
+        "name": "梁杰财 / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 24642103.6524547,
+        "change_24h": 1425143.895,
+        "address": "BX2Qw9ZSv1YSfuBx3y4nUKkorF278j1soXeangNUuyxR"
+      },
+      {
+        "name": "SOL / USDC",
+        "dex": "Raydium (CLMM)",
+        "volume_24h": 20181820.9296647,
+        "change_24h": 10.099,
+        "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv"
+      },
+      {
+        "name": "Google / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 18226743.5612631,
+        "change_24h": 10841.034,
+        "address": "8b6iRV1QB7u2VazHXUN1jfPjXHv4gHof3YmLDo9hEvRX"
+      }
+    ]
+  },
+  "trending": {
+    "pools": 20,
+    "younger_than_24h": 3,
+    "buy_sell_ratio": 2.48,
+    "top": [
+      {
+        "symbol": "SAKURA",
+        "dex": "PumpSwap",
+        "volume_24h": 799985.976873043,
+        "change_24h": -32.867,
+        "address": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp"
+      },
+      {
+        "symbol": "TWO",
+        "dex": "PumpSwap",
+        "volume_24h": 494982.312349917,
+        "change_24h": -2.938,
+        "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+      },
+      {
+        "symbol": "AgenC",
+        "dex": "PumpSwap",
+        "volume_24h": 953196.499469826,
+        "change_24h": 35.622,
+        "address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+      },
+      {
+        "symbol": "Pnut",
+        "dex": "Raydium",
+        "volume_24h": 1547185.8639091,
+        "change_24h": -42.103,
+        "address": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i"
+      },
+      {
+        "symbol": "three",
+        "dex": "PumpSwap",
+        "volume_24h": 731924.302135759,
+        "change_24h": 162.097,
+        "address": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z"
+      }
+    ]
+  },
+  "launches": {
+    "pools": 100,
+    "liquid": 13,
+    "liquid_pct": 13,
+    "by_dex": [
+      {
+        "dex": "Pump.fun",
+        "count": 68,
+        "share_pct": 68
+      },
+      {
+        "dex": "Meteora DAMM V2",
+        "count": 11,
+        "share_pct": 11
+      },
+      {
+        "dex": "PumpSwap",
+        "count": 10,
+        "share_pct": 10
+      },
+      {
+        "dex": "Meteora DBC",
+        "count": 6,
+        "share_pct": 6
+      }
+    ]
+  },
+  "network": {
+    "tps_total": 1093,
+    "tps_user": 1093,
+    "epoch": 1119,
+    "epoch_progress_pct": 1.7,
+    "slot": 483415359
+  },
+  "takeaways": [
+    "SOL is up 9.7% in 24h (+3.8% over 7 days).",
+    "62 of 64 top Solana-ecosystem tokens rose (97%), broad risk-on; the median token lagged SOL by 2.5 pp.",
+    "Solana memecoins trailed SOL by 3.4 pp (sector market cap +6.3%).",
+    "PumpSwap handled 61% of volume across the 20 busiest Solana pools.",
+    "3 of 20 trending pools are less than a day old; buyers lead with a 2.48 buy/sell ratio.",
+    "Of the 100 newest pools, 68% launched on Pump.fun and only 13 (13%) hold over $10,000 in liquidity.",
+    "Network: 1,093 transactions per second, epoch 1119 at 1.7%."
+  ]
+}
