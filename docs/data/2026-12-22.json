@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-22",
+  "sol": {
+    "price": 57.57,
+    "change_24h": -0.22,
+    "change_7d": 2.29,
+    "volume_24h": 2093608203.0,
+    "sparkline_7d": [
+      55.7623,
+      55.7734,
+      55.6951,
+      55.5902,
+      55.2942,
+      55.2136,
+      54.4255,
+      53.956,
+      54.3485,
+      55.1684,
+      55.8863,
+      56.7665,
+      57.7873,
+      57.8685,
+      57.3471,
+      55.3083,
+      55.6886,
+      55.3652,
+      55.539,
+      57.85,
+      57.7336,
+      59.2597,
+      60.0811,
+      59.9686,
+      60.4344,
+      59.7007,
+      60.1676,
+      59.5006,
+      59.4691,
+      59.6008,
+      59.9315,
+      60.4182,
+      58.6554,
+      58.7478,
+      59.1787,
+      57.8064,
+      57.6905,
+      57.2022,
+      57.9453,
+      57.857,
+      56.6832,
+      57.7523
+    ]
+  },
+  "breadth": {
+    "coins": 62,
+    "up": 20,
+    "up_pct": 32,
+    "median_change_24h": -0.39
+  },
+  "movers": {
+    "gainers": [
+      {
+        "name": "Canton",
+        "symbol": "CC",
+        "change_24h": 7.75,
+        "price": 0.082473,
+        "volume_24h": 15434330.0
+      },
+      {
+        "name": "SOON",
+        "symbol": "SOON",
+        "change_24h": 4.43,
+        "price": 0.194508,
+        "volume_24h": 4270237.0
+      },
+      {
+        "name": "apxUSD",
+        "symbol": "APXUSD",
+        "change_24h": 2.26,
+        "price": 0.966809,
+        "volume_24h": 1037268.0
+      },
+      {
+        "name": "deBridge",
+        "symbol": "DBR",
+        "change_24h": 2.21,
+        "price": 0.01468245,
+        "volume_24h": 3316891.0
+      },
+      {
+        "name": "Grass",
+        "symbol": "GRASS",
+        "change_24h": 1.56,
+        "price": 0.303037,
+        "volume_24h": 11468334.0
+      }
+    ],
+    "losers": [
+      {
+        "name": "Useless Coin",
+        "symbol": "USELESS",
+        "change_24h": -10.52,
+        "price": 0.108698,
+        "volume_24h": 10704000.0
+      },
+      {
+        "name": "Kamino",
+        "symbol": "KMNO",
+        "change_24h": -5.79,
+        "price": 0.01536761,
+        "volume_24h": 1753827.0
+      },
+      {
+        "name": "Pump.fun",
+        "symbol": "PUMP",
+        "change_24h": -5.41,
+        "price": 0.00253174,
+        "volume_24h": 61670372.0
+      },
+      {
+        "name": "Starknet",
+        "symbol": "STRK",
+        "change_24h": -5.0,
+        "price": 0.04763501,
+        "volume_24h": 106988235.0
+      },
+      {
+        "name": "Ethena",
+        "symbol": "ENA",
+        "change_24h": -4.55,
+        "price": 0.117098,
+        "volume_24h": 173749700.0
+      }
+    ]
+  },
+  "meme": {
+    "market_cap": 1613730395.4593441,
+    "change_24h": -3.7,
+    "volume_24h": 208422040.00925243,
+    "vs_sol_pp": -3.48
+  },
+  "dex": {
+    "pools": 20,
+    "volume_24h": 635254200.43612,
+    "by_dex": [
+      {
+        "dex": "PumpSwap",
+        "share_pct": 82.7,
+        "volume_24h": 525653348.2579445
+      },
+      {
+        "dex": "Orca",
+        "share_pct": 9.5,
+        "volume_24h": 60039199.9665032
+      },
+      {
+        "dex": "Manifest",
+        "share_pct": 5.2,
+        "volume_24h": 33159905.0473151
+      },
+      {
+        "dex": "Byreal",
+        "share_pct": 2.6,
+        "volume_24h": 16401747.1643571
+      }
+    ],
+    "top": [
+      {
+        "name": "P27 / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 86547059.3293646,
+        "change_24h": 22.661,
+        "address": "2ZVEJq2TZDnhu8wJs4uE6FnMXT8AM435YodNzP6MkKAD"
+      },
+      {
+        "name": "P27 / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 63338466.0863464,
+        "change_24h": 14.155,
+        "address": "4QHSiwHJN6Xn75d8sHf5wyqg7yYYme3B5zMT8fCHCuTx"
+      },
+      {
+        "name": "SOL / USDC",
+        "dex": "Orca",
+        "volume_24h": 60039199.9665032,
+        "change_24h": -0.243,
+        "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+      },
+      {
+        "name": "USFF / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 40051397.8393476,
+        "change_24h": -52.395,
+        "address": "8N7gBqi4zJYFRvyPYshLD9B8PRj9vAPBG7FgGDUQgmaB"
+      },
+      {
+        "name": "P27 / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 38273238.8525842,
+        "change_24h": -88.422,
+        "address": "9AzDyB3MdGvKyZEqKUZ48SKJ2zj3Ebrz559cKcZutMqC"
+      }
+    ]
+  },
+  "trending": {
+    "pools": 20,
+    "younger_than_24h": 4,
+    "buy_sell_ratio": 1.46,
+    "top": [
+      {
+        "symbol": "SOLC",
+        "dex": "PumpSwap",
+        "volume_24h": 12725737.1067099,
+        "change_24h": 170.061,
+        "address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC"
+      },
+      {
+        "symbol": "Pilly",
+        "dex": "PumpSwap",
+        "volume_24h": 6426228.20308352,
+        "change_24h": 1513.604,
+        "address": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D"
+      },
+      {
+        "symbol": "Cheese",
+        "dex": "PumpSwap",
+        "volume_24h": 2022432.93166832,
+        "change_24h": -12.76,
+        "address": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a"
+      },
+      {
+        "symbol": "ZOL",
+        "dex": "PumpSwap",
+        "volume_24h": 1093817.12516978,
+        "change_24h": 555.429,
+        "address": "58nMz19coFNTJWghuemQhTq84PE5xbVDZmBFdArmXrsU"
+      },
+      {
+        "symbol": "OBLIT",
+        "dex": "PumpSwap",
+        "volume_24h": 1936137.72525615,
+        "change_24h": 602.746,
+        "address": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa"
+      }
+    ]
+  },
+  "launches": {
+    "pools": 100,
+    "liquid": 8,
+    "liquid_pct": 8,
+    "by_dex": [
+      {
+        "dex": "Pump.fun",
+        "count": 81,
+        "share_pct": 81
+      },
+      {
+        "dex": "PumpSwap",
+        "count": 8,
+        "share_pct": 8
+      },
+      {
+        "dex": "Raydium Launchlab",
+        "count": 4,
+        "share_pct": 4
+      },
+      {
+        "dex": "Meteora DAMM V2",
+        "count": 4,
+        "share_pct": 4
+      }
+    ]
+  },
+  "network": {
+    "tps_total": 2038,
+    "tps_user": 2038,
+    "epoch": 1121,
+    "epoch_progress_pct": 85.7,
+    "slot": 484642338
+  },
+  "takeaways": [
+    "SOL is down 0.2% in 24h (+2.3% over 7 days).",
+    "20 of 62 top Solana-ecosystem tokens rose (32%), broad risk-off; the median token moved in line with SOL.",
+    "Solana memecoins trailed SOL by 3.5 pp (sector market cap -3.7%).",
+    "PumpSwap handled 83% of volume across the 20 busiest Solana pools.",
+    "4 of 20 trending pools are less than a day old; buyers lead with a 1.46 buy/sell ratio.",
+    "Of the 100 newest pools, 81% launched on Pump.fun and only 8 (8%) hold over $10,000 in liquidity.",
+    "Network: 2,038 transactions per second, epoch 1121 at 85.7%."
+  ]
+}
