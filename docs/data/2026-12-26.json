@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-26",
+  "sol": {
+    "price": 60.19,
+    "change_24h": -2.57,
+    "change_7d": -0.07,
+    "volume_24h": 1531391925.0,
+    "sparkline_7d": [
+      60.2617,
+      59.5417,
+      60.3715,
+      60.0149,
+      59.296,
+      59.6166,
+      61.2817,
+      60.1096,
+      59.4916,
+      59.0336,
+      59.2046,
+      58.0634,
+      57.7458,
+      57.1961,
+      57.5361,
+      57.5699,
+      56.7162,
+      57.282,
+      57.1318,
+      56.9463,
+      61.1651,
+      58.8627,
+      58.3315,
+      58.9595,
+      58.5487,
+      59.0101,
+      58.7994,
+      59.0351,
+      59.5674,
+      60.4004,
+      60.4443,
+      61.0559,
+      60.3406,
+      61.437,
+      61.7089,
+      62.0292,
+      61.6116,
+      60.8396,
+      61.2093,
+      61.3098,
+      59.8886,
+      59.7124
+    ]
+  },
+  "breadth": {
+    "coins": 60,
+    "up": 11,
+    "up_pct": 18,
+    "median_change_24h": -1.26
+  },
+  "movers": {
+    "gainers": [
+      {
+        "name": "Useless Coin",
+        "symbol": "USELESS",
+        "change_24h": 8.15,
+        "price": 0.125566,
+        "volume_24h": 11514050.0
+      },
+      {
+        "name": "Canton",
+        "symbol": "CC",
+        "change_24h": 6.64,
+        "price": 0.09011,
+        "volume_24h": 19253220.0
+      },
+      {
+        "name": "Kamino",
+        "symbol": "KMNO",
+        "change_24h": 1.5,
+        "price": 0.01696975,
+        "volume_24h": 1492423.0
+      }
+    ],
+    "losers": [
+      {
+        "name": "dogwifhat",
+        "symbol": "WIF",
+        "change_24h": -4.42,
+        "price": 0.112925,
+        "volume_24h": 18973997.0
+      },
+      {
+        "name": "Starknet",
+        "symbol": "STRK",
+        "change_24h": -4.21,
+        "price": 0.059992,
+        "volume_24h": 102529233.0
+      },
+      {
+        "name": "Zebec Network",
+        "symbol": "ZBCN",
+        "change_24h": -4.12,
+        "price": 0.0013988,
+        "volume_24h": 6682666.0
+      },
+      {
+        "name": "Grass",
+        "symbol": "GRASS",
+        "change_24h": -4.09,
+        "price": 0.307386,
+        "volume_24h": 15841337.0
+      },
+      {
+        "name": "World Liberty Financial",
+        "symbol": "WLFI",
+        "change_24h": -3.17,
+        "price": 0.00657622,
+        "volume_24h": 13356332.0
+      }
+    ]
+  },
+  "meme": {
+    "market_cap": 1724470919.8366776,
+    "change_24h": -1.75,
+    "volume_24h": 172951411.83830604,
+    "vs_sol_pp": 0.82
+  },
+  "dex": {
+    "pools": 20,
+    "volume_24h": 716639376.3708612,
+    "by_dex": [
+      {
+        "dex": "PumpSwap",
+        "share_pct": 85.6,
+        "volume_24h": 613361110.8241843
+      },
+      {
+        "dex": "Orca",
+        "share_pct": 8.4,
+        "volume_24h": 59913247.0064958
+      },
+      {
+        "dex": "Byreal",
+        "share_pct": 3.8,
+        "volume_24h": 27223887.6079304
+      },
+      {
+        "dex": "Manifest",
+        "share_pct": 2.3,
+        "volume_24h": 16141130.9322507
+      }
+    ],
+    "top": [
+      {
+        "name": "FCR / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 125797167.225389,
+        "change_24h": 21.859,
+        "address": "Go4xffmuQ1hm3mG1oAXrN1otd7uXCnjPu7aw9PwNYqT4"
+      },
+      {
+        "name": "UGR / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 112017236.253781,
+        "change_24h": 1550.194,
+        "address": "88RpBjAwSefV9dFx3FXtnTgeShaCY76ikxRBAhH5YjjX"
+      },
+      {
+        "name": "UGR / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 85241544.1049062,
+        "change_24h": 10799.604,
+        "address": "8UXjB1TTNMz5hd38QAKFovwVDdroMHP1e6eLCRCP6jfr"
+      },
+      {
+        "name": "FCR / SOL",
+        "dex": "PumpSwap",
+        "volume_24h": 52276464.0624498,
+        "change_24h": -99.906,
+        "address": "DHmqpgWknxBjy28Mpck32XL7WMsXfdon5xo8YFpEqEYK"
+      },
+      {
+        "name": "SOL / USDC",
+        "dex": "Orca",
+        "volume_24h": 39872109.8561151,
+        "change_24h": -2.538,
+        "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+      }
+    ]
+  },
+  "trending": {
+    "pools": 20,
+    "younger_than_24h": 7,
+    "buy_sell_ratio": 1.55,
+    "top": [
+      {
+        "symbol": "JESUS",
+        "dex": "PumpSwap",
+        "volume_24h": 36187.4072249053,
+        "change_24h": -94.221,
+        "address": "6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN"
+      },
+      {
+        "symbol": "TAPP",
+        "dex": "PumpSwap",
+        "volume_24h": 5450662.97166871,
+        "change_24h": 3349.56,
+        "address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN"
+      },
+      {
+        "symbol": "HELP",
+        "dex": "PumpSwap",
+        "volume_24h": 1182414.35350957,
+        "change_24h": -49.904,
+        "address": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44"
+      },
+      {
+        "symbol": "JELLYT",
+        "dex": "PumpSwap",
+        "volume_24h": 1542648.62231984,
+        "change_24h": -77.548,
+        "address": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv"
+      },
+      {
+        "symbol": "USELESS",
+        "dex": "Raydium",
+        "volume_24h": 1224068.03535587,
+        "change_24h": 7.755,
+        "address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp"
+      }
+    ]
+  },
+  "launches": {
+    "pools": 100,
+    "liquid": 17,
+    "liquid_pct": 17,
+    "by_dex": [
+      {
+        "dex": "Pump.fun",
+        "count": 73,
+        "share_pct": 73
+      },
+      {
+        "dex": "PumpSwap",
+        "count": 11,
+        "share_pct": 11
+      },
+      {
+        "dex": "FluxBeam",
+        "count": 6,
+        "share_pct": 6
+      },
+      {
+        "dex": "Meteora DAMM V2",
+        "count": 4,
+        "share_pct": 4
+      }
+    ]
+  },
+  "network": {
+    "tps_total": 1576,
+    "tps_user": 1576,
+    "epoch": 1125,
+    "epoch_progress_pct": 52.3,
+    "slot": 486226092
+  },
+  "takeaways": [
+    "SOL is down 2.6% in 24h (-0.1% over 7 days).",
+    "11 of 60 top Solana-ecosystem tokens rose (18%), broad risk-off; the median token outperformed SOL by 1.3 pp.",
+    "Solana memecoins beat SOL by 0.8 pp (sector market cap -1.8%).",
+    "PumpSwap handled 86% of volume across the 20 busiest Solana pools.",
+    "7 of 20 trending pools are less than a day old; buyers lead with a 1.55 buy/sell ratio.",
+    "Of the 100 newest pools, 73% launched on Pump.fun and only 17 (17%) hold over $10,000 in liquidity.",
+    "Network: 1,576 transactions per second, epoch 1125 at 52.3%."
+  ]
+}
