@@ -158,5 +158,13 @@
     "meme_vs_sol_pp": 0.82,
     "liquid_pct": 17,
     "tps_user": 1576
+  },
+  {
+    "date": "2026-12-27",
+    "sol_price": 60.45,
+    "up_pct": 71,
+    "meme_vs_sol_pp": 0.35,
+    "liquid_pct": 10,
+    "tps_user": 1764
   }
 ]
